@@ -1,5 +1,5 @@
-.screen.setup-v2{position:relative;max-width:520px;background:#0f1216 url("../assets/setup-bg.png?v=11") center top/cover no-repeat}
-body[data-theme=light] .screen.setup-v2{background:#eaedf1 url("../assets/setup-bg.png?v=11") center top/cover no-repeat}
+.screen.setup-v2{position:relative;max-width:520px;background:#0f1216 url("../assets/setup-bg.png?v=12") center top/cover no-repeat}
+body[data-theme=light] .screen.setup-v2{background:#eaedf1 url("../assets/setup-bg.png?v=12") center top/cover no-repeat}
 .screen.setup-v2::before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(12,15,20,.68),rgba(12,15,20,.88))}
 body[data-theme=light] .screen.setup-v2::before{background:linear-gradient(180deg,rgba(234,237,241,.74),rgba(234,237,241,.9))}
 .screen.setup-v2>*{position:relative;z-index:1}
