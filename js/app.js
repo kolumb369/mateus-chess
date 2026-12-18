@@ -89,7 +89,7 @@ function header(title,back,right){
 function startGame(){
   const c=S.cfg; let col=c.color; if(col==='r') col=Math.random()<.5?'w':'b';
   const tc=TCS[c.tc];
-  G={game:new Chess(), human:col, lvl:levelOf(c.level), tcKey:c.tc, tc:tc, clocks:tc?{w:tc.b*1000,b:tc.b*1000}:null,
+  const _m=localStorage.getItem("mateus_setup_mode")||"bot",_f=(localStorage.getItem("mateus_setup_fen")||"").trim(),_cg=new Chess();if(_m==="fen"&&_f)_cg.load(_f);G={mode:_m,game:_cg, human:col, lvl:levelOf(c.level), tcKey:c.tc, tc:tc, clocks:tc?{w:tc.b*1000,b:tc.b*1000}:null,
      flipped:col==='b', sel:null, targets:[], last:null, over:false, thinking:false, ev:0, evKnown:false, drawBlocked:0, lastTick:0};
   go('game');
 }
@@ -109,7 +109,7 @@ function vGame(){
   </div></div>`;
   renderAll(false);
   startClock();
-  if(G.game.turn()!==G.human && !G.over) botTurn();
+  if((G.mode!=="local"&&G.game.turn()!==G.human) && !G.over) botTurn();
 }
 const botColor=()=>G.human==='w'?'b':'w';
 function renderAll(anim,move){ renderBoard(anim,move); renderStrips(); renderMoves(); renderStatus(); renderEval(); }
@@ -171,7 +171,7 @@ function captured(){
 function renderStrips(){
   const cap=captured();
   const one=(col)=>{
-    const isBot=col!==G.human, name=isBot?`${t('botName')} · ${G.lvl.elo}`:esc(S.name);
+    const isLoc=G.mode==="local", isBot=!isLoc&&col!==G.human, name=isLoc?(col===G.human?esc(S.name):t('localOpp')):(isBot?`${t('botName')} · ${G.lvl.elo}`:esc(S.name));
     const av=isBot?img(col,'n','av'):img(col,'k','av');
     const items=cap.res[col].map(k=>img(col==='w'?'b':'w',k,'cap')).join('');
     const adv=(col==='w'?cap.diff:-cap.diff); const advT=adv>0?`<em>+${adv}</em>`:'';
@@ -217,7 +217,7 @@ function stopClock(){ if(clockTimer){clearInterval(clockTimer);clockTimer=null;}
 
 /* interaction */
 function onSquare(sq){
-  if(!G||G.over||G.thinking||G.game.turn()!==G.human) return;
+  if(!G||G.over||G.thinking||(G.mode!=="local"&&G.game.turn()!==G.human)) return;
   const g=G.game, p=g.get(sq);
   if(G.sel){
     const cands=G.targets.filter(m=>m.to===sq);
@@ -226,12 +226,12 @@ function onSquare(sq){
       return humanMove(G.sel,sq);
     }
   }
-  if(p&&p.color===G.human){ G.sel=sq; G.targets=g.moves({square:sq,verbose:true}); Sound.sfx('click'); }
+  if(p&&(G.mode==="local"||p.color===G.human)){ G.sel=sq; G.targets=g.moves({square:sq,verbose:true}); Sound.sfx('click'); }
   else { G.sel=null; G.targets=[]; }
   renderBoard(false);
 }
 function askPromo(from,to){
-  const col=G.human;
+  const col=G.mode==="local"?G.game.turn():G.human;
   const m=modal(`<div class="mt">${t('promo')}</div><div class="promo">${'qrbn'.split('').map(k=>`<button data-pr="${k}">${img(col,k)}</button>`).join('')}</div>`);
   m.addEventListener('click',e=>{ const b=e.target.closest('[data-pr]'); if(b){ m.close(); humanMove(from,to,b.dataset.pr); } });
 }
@@ -248,7 +248,7 @@ function afterMove(mv,byHuman){
   const over=checkOver();
   renderAll(true,mv);
   if(over) return;
-  if(G.game.turn()!==G.human) botTurn();
+  if((G.mode!=="local"&&G.game.turn()!==G.human)) botTurn();
 }
 function checkOver(){
   const g=G.game; if(!g.game_over()) return false;
