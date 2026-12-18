@@ -1,0 +1,31 @@
+html,body{max-width:100%;overflow-x:hidden}
+.screen,.tlayout,.tmain,.pcsplit,.opsplit,.card,.pdemo,.ptxt,.opdet,.info,.pstrip,.boardwrap,.ctrl{min-width:0;max-width:100%}
+.thead h2,.thead p,.ptxt h3,.ptxt p,.ptxt li,.opdet h3,.opdet p,.mvline,.info h4,.info p,.vars button,.vars small,.oplist b,.oplist small,.pname,.status{overflow-wrap:anywhere;word-break:break-word;white-space:normal}
+.tabs,.chips,.tside{display:flex;flex-wrap:wrap;gap:6px;overflow-x:visible;padding-bottom:0}
+.tabs button,.chips button,.tside button{flex:1 1 calc(50% - 6px);min-width:0;padding:9px 8px;font-size:13px;line-height:1.2;text-align:center;white-space:normal}
+.plist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.plist button{min-width:0;width:100%;padding:8px 4px;gap:4px;justify-content:center;font-size:12px;line-height:1.15;white-space:normal;text-align:center}
+.plist button .pc.xs{width:20px;height:20px;flex:none}
+.pdemo{grid-template-columns:minmax(0,1fr);gap:10px}
+.mini{width:min(100%,calc(100vw - 56px),320px);max-width:100%;margin:0 auto;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr))}
+.mini>div{min-width:0;min-height:0;overflow:hidden}
+.mini .pc{width:88%;height:88%;max-width:100%;max-height:100%}
+.opboard{grid-template-columns:minmax(0,1fr);justify-items:center}
+.opboard .mini{width:min(100%,calc(100vw - 56px),300px)}
+.opboard .ctl{width:min(100%,300px)}
+.boardwrap{width:100%;gap:6px;align-items:center;justify-content:center}
+.board{--bs:min(calc(100vw - 46px),calc(100dvh - 300px),520px);width:var(--bs);height:var(--bs);max-width:calc(100vw - 46px);max-height:calc(100vw - 46px);min-width:0;min-height:0;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr))}
+.evalbar{width:10px;height:min(calc(100vw - 46px),calc(100dvh - 300px),520px);max-height:calc(100vw - 46px);flex:none}
+.sq{min-width:0;min-height:0;overflow:hidden}
+.pstrip{gap:8px;padding:4px 0;min-height:42px}
+.caps{flex-wrap:wrap;height:auto;min-height:18px}
+.clock{font-size:18px;padding:4px 9px;flex:none}
+.ctrl{gap:6px;margin-top:8px}
+.ctrl button{min-width:0;padding:8px 2px;font-size:19px}
+.ctrl button span{font-size:11px;line-height:1.15;white-space:normal;text-align:center}
+.card{padding:12px;margin-bottom:10px}
+.row{border-bottom:0;padding:8px 0}
+.hrow{border-bottom:0;padding:9px 0}
+.thead{margin-bottom:8px}
+.status{padding:6px 0 2px;min-height:26px;font-size:14px}
+.moves{padding:6px 8px;min-height:36px;font-size:14px;max-width:100%}
