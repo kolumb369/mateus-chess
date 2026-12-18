@@ -1,4 +1,5 @@
-html,body{max-width:100%;overflow-x:hidden}
+html,body{max-width:100%;overflow-x:clip;overflow-y:auto;height:auto;touch-action:pan-y pinch-zoom;-webkit-overflow-scrolling:touch;overscroll-behavior-y:auto}
+.screen{overflow:visible}
 .screen,.tlayout,.tmain,.pcsplit,.opsplit,.card,.pdemo,.ptxt,.opdet,.info,.pstrip,.boardwrap,.ctrl{min-width:0;max-width:100%}
 .thead h2,.thead p,.ptxt h3,.ptxt p,.ptxt li,.opdet h3,.opdet p,.mvline,.info h4,.info p,.vars button,.vars small,.oplist b,.oplist small,.pname,.status{overflow-wrap:anywhere;word-break:break-word;white-space:normal}
 .tabs,.chips,.tside{display:flex;flex-wrap:wrap;gap:6px;overflow-x:visible;padding-bottom:0}
