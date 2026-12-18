@@ -3,7 +3,7 @@
 var MODES=["bot","rated","online","local","puzzle","fen"];
 function getMode(){var m=localStorage.getItem("mateus_setup_mode");return MODES.indexOf(m)>=0?m:"bot";}
 function setMode(m){localStorage.setItem("mateus_setup_mode",m);}
-function tr(k){var sv={};try{sv=JSON.parse(localStorage.getItem("mateus_chess_v1")||"{}");}catch(e){}var l=(sv.set&&sv.set.lang)||"uk";var d=(window.I18N&&(I18N[l]||I18N.uk))||{};return d[k]||k;}
+function tr(k){var sv={};try{sv=JSON.parse(localStorage.getItem("mateus_chess_v1")||"{}");}catch(e){}var l=(sv.set&&sv.set.lang)||"uk";var d=(window.I18N&&(I18N[l]||I18N.uk))||{};var FB={uk:{modeLbl:"Режим гри",m_bot:"З ботом",m_rated:"Рейтингова",m_online:"Онлайн",m_local:"Сам із собою",m_puzzle:"Задачі",m_fen:"З позиції",m_onlineNote:"Підбір суперника з’явиться після підключення сервера.",m_puzzleNote:"Тактичний тренажер у підготовці — обери інший режим для партії.",m_fenPh:"Встав FEN (необов’язково)",m_fenBad:"Некоректний FEN",localOpp:"Другий гравець"},en:{modeLbl:"Game mode",m_bot:"Vs Bot",m_rated:"Rated",m_online:"Online",m_local:"Pass & Play",m_puzzle:"Puzzles",m_fen:"From FEN",m_onlineNote:"Matchmaking will go live once the game server is linked.",m_puzzleNote:"Tactics trainer is in progress — pick another mode to play.",m_fenPh:"Paste FEN (optional)",m_fenBad:"Invalid FEN",localOpp:"Second player"}};return d[k]||(FB[l]||FB.uk)[k]||k;}
 function enhance(){
   var scr=document.querySelector("#app .screen");
   if(!scr||!scr.querySelector("[data-act=startGame]")) return;
