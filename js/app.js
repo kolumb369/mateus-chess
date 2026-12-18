@@ -461,7 +461,7 @@ window.addEventListener('resize',()=>{});
 /* ================= Boot ================= */
 applyTheme();
 Sound.setMusic(S.set.music); Sound.setSfx(S.set.sfx); Sound.setTrack(S.set.track);
-Engine.onReady(()=>{ engStat(); });
+Engine.onReady(()=>{ engStat(); if(cur==='game'&&G){ G.sfPlayed=Engine.getMode()==='stockfish'; renderStrips(); engWarn(); } });
 Engine.init();
 save();
 vMenu();
