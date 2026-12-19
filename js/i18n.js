@@ -61,3 +61,6 @@ Object.assign(I18N.en,{bdCust:"Board customization",bdPal:"Board colors",pSlate:
 
 Object.assign(I18N.uk,{ls1:"Урок 1: Ходи та взяття",ls2:"Урок 2: Захист від шаху",ls3:"Урок 3: Мат в 1 хід",ls4:"Урок 4: Рокіровка",ls5:"Урок 5: Вилка конем",ls6:"Урок 6: Зв’язка фігури",lsNext:"Наступний урок",lsStep:"Крок",lsTryAgain:"Не той хід — подивись підказку вище й спробуй ще раз."});
 Object.assign(I18N.en,{ls1:"Lesson 1: Moves & Captures",ls2:"Lesson 2: Defending Check",ls3:"Lesson 3: Mate in 1",ls4:"Lesson 4: Castling",ls5:"Lesson 5: Knight Fork",ls6:"Lesson 6: Pinning a Piece",lsNext:"Next lesson",lsStep:"Step",lsTryAgain:"Not the target move — read the tip above and try again."});
+
+Object.assign(I18N.uk,{pWalnut:"Ретро-дерево",pcFaceted:"Грановані"});
+Object.assign(I18N.en,{pWalnut:"Retro Walnut",pcFaceted:"Faceted"});

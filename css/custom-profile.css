@@ -18,3 +18,6 @@ body.no-coords .sq .coord-r,body.no-coords .sq .coord-f{display:none}
 .av-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
 .av-btn{padding:7px 0;border-radius:10px;border:1px solid var(--bd);background:var(--card2);color:var(--tx);font-size:18px;text-align:center}
 .av-btn.on{background:var(--acc);color:var(--accT);border-color:var(--acc)}
+
+body[data-bpal=walnut] .board,body[data-bpal=walnut] .gfx-prev{background:url("../assets/boards/walnut.png?v=38") center/100% 100% no-repeat}
+body[data-bpal=walnut] .board .sq.l,body[data-bpal=walnut] .board .sq.d,body[data-bpal=walnut] .gfx-prev div.l,body[data-bpal=walnut] .gfx-prev div.d{background:transparent}
