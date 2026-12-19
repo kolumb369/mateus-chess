@@ -1,0 +1,9 @@
+.board{position:relative;touch-action:none}
+body.dragging-piece{overflow:hidden;touch-action:none}
+.sq.drag-over{box-shadow:inset 0 0 0 2px rgba(197,205,214,.75)}
+body[data-theme=light] .sq.drag-over{box-shadow:inset 0 0 0 2px rgba(56,66,80,.75)}
+.sq.premove{background-image:linear-gradient(135deg,rgba(88,124,164,.42),rgba(88,124,164,.42))!important}
+.drag-ghost{position:fixed;pointer-events:none;z-index:999;transform:translate(-50%,-58%) scale(1.18);filter:drop-shadow(0 10px 14px rgba(0,0,0,.45));transition:none}
+.ux-arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:12}
+.ctrl{flex-wrap:wrap}
+.ctrl button{flex:1 1 18%;min-width:54px}

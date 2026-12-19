@@ -43,3 +43,6 @@ pawn:'Pawn', knight:'Knight', bishop:'Bishop', rook:'Rook', queen:'Queen', king:
 
 Object.assign(I18N.uk,{modeLbl:"Режим гри",m_bot:"З ботом",m_rated:"Рейтингова",m_online:"Онлайн",m_local:"Сам із собою",m_puzzle:"Задачі",m_fen:"З позиції",m_onlineNote:"Підбір суперника з’явиться після підключення сервера.",m_puzzleNote:"Тактичний тренажер у підготовці — обери інший режим для партії.",m_fenPh:"Встав FEN (необов’язково)",m_fenBad:"Некоректний FEN",localOpp:"Другий гравець"});
 Object.assign(I18N.en,{modeLbl:"Game mode",m_bot:"Vs Bot",m_rated:"Rated",m_online:"Online",m_local:"Pass & Play",m_puzzle:"Puzzles",m_fen:"From FEN",m_onlineNote:"Matchmaking will go live once the game server is linked.",m_puzzleNote:"Tactics trainer is in progress — pick another mode to play.",m_fenPh:"Paste FEN (optional)",m_fenBad:"Invalid FEN",localOpp:"Second player"});
+
+Object.assign(I18N.uk,{hintBtn:"Підказка",threatBtn:"Загроза",premoveSet:"Премув: ",calcWait:"Рахую...",noThreat:"Прямих загроз немає"});
+Object.assign(I18N.en,{hintBtn:"Hint",threatBtn:"Threat",premoveSet:"Premove: ",calcWait:"Thinking...",noThreat:"No immediate threat"});
