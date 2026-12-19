@@ -2,7 +2,7 @@ body[data-bpal=slate]{--sqL:#cfd6de;--sqD:#556171}
 body[data-bpal=marble]{--sqL:#e4e8ed;--sqD:#727f90}
 body[data-bpal=fjord]{--sqL:#c5d3de;--sqD:#41596e}
 body[data-bpal=oak]{--sqL:#d4cfc9;--sqD:#5b534e}
-body[data-bpal=walnut] .board,body[data-bpal=walnut] .gfx-prev{background:url("../assets/boards/walnut.png?v=47") center/100% 100% no-repeat!important}
+body[data-bpal=walnut] .board,body[data-bpal=walnut] .gfx-prev{background:url("../assets/boards/walnut.png?v=48") center/100% 100% no-repeat!important}
 body[data-bpal=walnut] .board .sq.l,body[data-bpal=walnut] .board .sq.d,body[data-bpal=walnut] .gfx-prev div.l,body[data-bpal=walnut] .gfx-prev div.d{background:transparent!important}
 body[data-pcstyle=sculpt] .pc{filter:contrast(1.16) saturate(.92) drop-shadow(0 3px 4px rgba(0,0,0,.52))}
 body[data-pcstyle=graphite] .pc{filter:grayscale(.65) contrast(1.18) brightness(.96)}
@@ -19,8 +19,11 @@ body.no-coords .sq .coord-r,body.no-coords .sq .coord-f{display:none}
 .gfx-prev div.d{background:var(--sqD)}
 .gfx-prev img{width:84%;height:84%;object-fit:contain}
 .cust-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px 0 12px}
-.cust-btn{min-height:42px;padding:9px 8px;border:0;border-radius:12px;overflow:hidden;background-color:transparent;background-image:url("../assets/ui/btn-2.png?v=47");background-size:100% 100%;background-repeat:no-repeat;color:#e8ecf0;font-size:13px;font-weight:600;text-align:center;text-shadow:0 1px 2px rgba(0,0,0,.45)}
-.cust-btn:nth-child(3n){background-image:url("../assets/ui/btn-3.png?v=47")}
-.cust-btn.on{background-image:url("../assets/ui/btn-1.png?v=47");color:#111419;text-shadow:none}
+.cust-btn{min-height:42px;padding:9px 8px;border:0;border-radius:12px;overflow:hidden;background-color:transparent;background-image:url("../assets/ui/btn-2.png?v=48");background-size:100% 100%;background-repeat:no-repeat;color:#e8ecf0;font-size:13px;font-weight:600;text-align:center;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.cust-btn:nth-child(3n){background-image:url("../assets/ui/btn-3.png?v=48")}
+.cust-btn.on{background-image:url("../assets/ui/btn-1.png?v=48");color:#111419;text-shadow:none}
 
-.board .sq .pc{width:98%!important;height:98%!important;max-width:98%!important;max-height:98%!important;object-fit:contain!important;filter:contrast(1.08) drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+
+
+.board .sq{padding:0!important}
+.board .sq .pc{width:96%!important;height:96%!important;max-width:96%!important;max-height:96%!important;object-fit:contain!important;transform:scale(1.05);filter:contrast(1.06) drop-shadow(0 2px 3px rgba(0,0,0,.48))}
