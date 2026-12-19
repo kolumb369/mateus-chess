@@ -109,7 +109,7 @@ function vGame(){
   </div></div>`;
   renderAll(false);
   startClock();
-  if((G.mode!=="local"&&G.game.turn()!==G.human) && !G.over) botTurn();
+  if(((G.mode==="bot"||G.mode==="rated"||G.mode==="endgame")&&G.game.turn()!==G.human) && !G.over) botTurn();
 }
 const botColor=()=>G.human==='w'?'b':'w';
 function renderAll(anim,move){ renderBoard(anim,move); renderStrips(); renderMoves(); renderStatus(); renderEval(); }
@@ -217,7 +217,7 @@ function stopClock(){ if(clockTimer){clearInterval(clockTimer);clockTimer=null;}
 
 /* interaction */
 function onSquare(sq){
-  if(!G||G.over||G.thinking||(G.mode!=="local"&&G.game.turn()!==G.human)) return;
+  if(!G||G.over||G.thinking||((G.mode==="bot"||G.mode==="rated"||G.mode==="endgame")&&G.game.turn()!==G.human)) return;
   const g=G.game, p=g.get(sq);
   if(G.sel){
     const cands=G.targets.filter(m=>m.to===sq);
@@ -248,7 +248,7 @@ function afterMove(mv,byHuman){
   const over=checkOver();
   renderAll(true,mv);
   if(over) return;
-  if((G.mode!=="local"&&G.game.turn()!==G.human)) botTurn();
+  if(((G.mode==="bot"||G.mode==="rated"||G.mode==="endgame")&&G.game.turn()!==G.human)) botTurn();
 }
 function checkOver(){
   const g=G.game; if(!g.game_over()) return false;
