@@ -31,7 +31,7 @@ function enhance(){
   grid.addEventListener("click",function(e){var b=e.target.closest("[data-mode]");if(!b)return;setMode(b.dataset.mode);grid.querySelectorAll(".mode-btn").forEach(function(x){x.classList.toggle("on",x===b);});sync();});
   sync();
 }
-document.addEventListener("click",function(e){var st=e.target.closest("[data-act=startGame]");if(!st)return;var m=getMode();if(m==="online"||m==="puzzle"){e.stopImmediatePropagation();e.preventDefault();alert(tr(m==="online"?"m_onlineNote":"m_puzzleNote"));return;}if(m==="fen"){var f=(localStorage.getItem("mateus_setup_fen")||"").trim();if(f){var test=new Chess();if(!test.load(f)){e.stopImmediatePropagation();e.preventDefault();alert(tr("m_fenBad"));return;}}}},true);
+document.addEventListener("click",function(e){var st=e.target.closest("[data-act=startGame]");if(!st)return;var m=getMode();if(m==="online"){e.stopImmediatePropagation();e.preventDefault();alert(tr("m_onlineNote"));return;}if(m==="fen"){var f=(localStorage.getItem("mateus_setup_fen")||"").trim();if(f){var test=new Chess();if(!test.load(f)){e.stopImmediatePropagation();e.preventDefault();alert(tr("m_fenBad"));return;}}}},true);
 var app=document.getElementById("app");
 if(app) new MutationObserver(enhance).observe(app,{childList:true,subtree:true});
 enhance();

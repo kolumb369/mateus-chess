@@ -7,4 +7,4 @@ body[data-theme=light] .tr-stats{background:#e2e7ed;color:#1f2732}
 body[data-theme=light] .tr-note{background:#e3e8ee;color:#1d2530}
 .board.blindfold .pc{opacity:0!important}
 body[data-theme=light] .setup-v2 .mode-btn.sub-on{background:#384250;color:#f2f5f8}
-.setup-v2 .mode-btn.sub-on{background:#c5cdd6;color:#11151b}
+.setup-v2 .mode-btn.sub-on{background-image:url("../assets/ui/btn-1.png?v=32");color:#111419;text-shadow:none}
