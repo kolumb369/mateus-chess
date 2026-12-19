@@ -1,0 +1,23 @@
+.rev-bar{display:flex;align-items:center;gap:6px;margin:6px 0}
+body[data-theme=light] .rev-bar button{background:#e2e7ec;color:#1d2229;border-color:#c2ccd8}
+.rev-bar button{flex:1;padding:7px 4px;border-radius:9px;background:#1b2028;border:1px solid #2e3642;color:#dce3ec;font-size:13px;font-weight:600}
+.rev-bar button.pgn-t{flex:1.4}
+.rev-banner{margin:4px 0;padding:6px 10px;border-radius:9px;background:#202733;border:1px solid #384456;color:#cbd5e1;font-size:12px;text-align:center}
+body[data-theme=light] .rev-banner{background:#dfe5ec;border-color:#b8c4d2;color:#242d38}
+.rev-box{margin-top:10px;padding:10px;border-radius:12px;background:#151920;border:1px solid #2b323e;text-align:left}
+body[data-theme=light] .rev-box{background:#f1f4f8;border-color:#c5cfd9}
+.rev-acc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.rev-stat{padding:8px;border-radius:9px;background:#1d222b;text-align:center}
+body[data-theme=light] .rev-stat{background:#e3e8ee}
+.rev-stat b{display:block;font-size:18px;margin-top:2px;color:#e8ecf0}
+body[data-theme=light] .rev-stat b{color:#18202a}
+.rev-tags{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;margin-bottom:8px}
+.rev-pill{padding:3px 8px;border-radius:99px;background:#232a35;color:#cfd8e3}
+rev-pill.bad{background:rgba(168,72,72,.28);color:#eab8b8}
+.rev-list{max-height:150px;overflow-y:auto;font-size:12px;line-height:1.45;border-top:1px solid #2a313d;padding-top:6px}
+.rev-row{display:flex;justify-content:space-between;padding:3px 4px;border-radius:6px;cursor:pointer}
+.rev-row:hover{background:rgba(197,205,214,.1)}
+.pgn-area{width:100%;height:74px;margin:6px 0;padding:8px;border-radius:9px;border:1px solid #323a48;background:#11151b;color:#e4e9ef;font-size:12px;user-select:text;-webkit-user-select:text}
+body[data-theme=light] .pgn-area{background:#fff;border-color:#bcc6d2;color:#1b222a}
+.pgn-acts{display:flex;gap:6px;flex-wrap:wrap}
+.pgn-acts button{flex:1 1 30%;padding:8px 6px;border-radius:9px;background:#232a35;border:1px solid #353f4f;color:#e6ebf0;font-size:12px;font-weight:600}

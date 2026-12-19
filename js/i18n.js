@@ -46,3 +46,6 @@ Object.assign(I18N.en,{modeLbl:"Game mode",m_bot:"Vs Bot",m_rated:"Rated",m_onli
 
 Object.assign(I18N.uk,{hintBtn:"Підказка",threatBtn:"Загроза",premoveSet:"Премув: ",calcWait:"Рахую...",noThreat:"Прямих загроз немає"});
 Object.assign(I18N.en,{hintBtn:"Hint",threatBtn:"Threat",premoveSet:"Premove: ",calcWait:"Thinking...",noThreat:"No immediate threat"});
+
+Object.assign(I18N.uk,{revBtn:"Аналіз партії",revRun:"Аналізую ходи...",accW:"Точність білих",accB:"Точність чорних",tagBest:"Найкращий",tagInacc:"Неточність",tagMist:"Помилка",tagBlun:"Зевок",pgnBtn:"PGN / FEN",copyPgn:"Копіювати PGN",copyFen:"Копіювати FEN",impPgn:"Завантажити PGN",copied:"Скопійовано",badPgn:"Не вдалося прочитати PGN",revMode:"Перегляд позиції (натисни >| щоб повернутися)"});
+Object.assign(I18N.en,{revBtn:"Game Review",revRun:"Reviewing moves...",accW:"White accuracy",accB:"Black accuracy",tagBest:"Best",tagInacc:"Inaccuracy",tagMist:"Mistake",tagBlun:"Blunder",pgnBtn:"PGN / FEN",copyPgn:"Copy PGN",copyFen:"Copy FEN",impPgn:"Load PGN",copied:"Copied",badPgn:"Invalid PGN",revMode:"Viewing history (tap >| to return)"});
