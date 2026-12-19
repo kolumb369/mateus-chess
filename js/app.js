@@ -89,7 +89,7 @@ function header(title,back,right){
 function startGame(){
   const c=S.cfg; let col=c.color; if(col==='r') col=Math.random()<.5?'w':'b';
   const tc=TCS[c.tc];
-  const _m=localStorage.getItem("mateus_setup_mode")||"bot",_f=(localStorage.getItem("mateus_setup_fen")||"").trim(),_cg=new Chess();if(_m==="fen"&&_f)_cg.load(_f);G={mode:_m,game:_cg, human:col, lvl:levelOf(c.level), tcKey:c.tc, tc:tc, clocks:tc?{w:tc.b*1000,b:tc.b*1000}:null,
+  const _m=localStorage.getItem("mateus_setup_mode")||"bot",_f=(localStorage.getItem("mateus_setup_fen")||"").trim(),_cg=new Chess();if(_m==="fen"&&_f)_cg.load(_f);window.G=G={mode:_m,game:_cg, human:col, lvl:levelOf(c.level), tcKey:c.tc, tc:tc, clocks:tc?{w:tc.b*1000,b:tc.b*1000}:null,
      flipped:col==='b', sel:null, targets:[], last:null, over:false, thinking:false, ev:0, evKnown:false, drawBlocked:0, lastTick:0};
   go('game');
 }
