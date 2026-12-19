@@ -1,5 +1,4 @@
-const CACHE = "mateus-chess-v27";
-const CORE = ["./","./index.html","./manifest.webmanifest","./engine/config.js","./engine/stockfish.js","./js/lib/chess.js","./js/i18n.js","./js/data.js","./js/audio.js","./js/engine.js","./js/app.js"];
-self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
-self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
-self.addEventListener("fetch", e => { if (e.request.method !== "GET") return; e.respondWith(caches.match(e.request).then(cached => cached || fetch(e.request).then(res => { if (res && res.status === 200 && res.type === "basic") { const cp = res.clone(); caches.open(CACHE).then(c => c.put(e.request, cp)); } return res; }).catch(() => cached))); });
+const CACHE = "mateus-chess-v35";
+self.addEventListener("install", e => self.skipWaiting());
+self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener("fetch", e => { if (e.request.method !== "GET") return; const u = e.request.url; if (u.includes("/engine/") || u.includes("/assets/")) { e.respondWith(caches.match(e.request).then(c => c || fetch(e.request).then(r => { if (r && r.status === 200) { const cp = r.clone(); caches.open(CACHE).then(ca => ca.put(e.request, cp)); } return r; }))); return; } e.respondWith(fetch(e.request).catch(() => caches.match(e.request))); });
