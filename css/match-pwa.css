@@ -1,0 +1,11 @@
+.offer-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0;padding:8px 10px;border-radius:11px;background:#1b2029;border:1px solid #323c4b;color:#e3e8ee;font-size:13px}
+body[data-theme=light] .offer-bar{background:#e4e9ef;border-color:#bcc6d2;color:#1b222a}
+.offer-acts{display:flex;gap:6px;flex:none}
+.offer-acts button{padding:6px 10px;border-radius:8px;border:1px solid #3c4759;background:#262e3b;color:#e8ecf0;font-size:12px;font-weight:600}
+.offer-acts button.ok{background:#c5cdd6;color:#11151b;border-color:#c5cdd6}
+body[data-theme=light] .offer-acts button.ok{background:#384250;color:#f2f5f8;border-color:#384250}
+.clock.low-time{background:rgba(168,68,68,.26)!important;color:#f0b6b6!important;border:1px solid rgba(188,82,82,.55);animation:pulseLow 1s infinite}
+body[data-theme=light] .clock.low-time{background:rgba(176,66,66,.16)!important;color:#8f2424!important;border-color:rgba(176,66,66,.45)}
+@keyframes pulseLow{0%,100%{opacity:1}50%{opacity:.72}}
+.pwa-btn{width:80%;margin:10px auto 0;padding:11px 14px;border-radius:14px;border:1px solid rgba(197,205,214,.28);background:rgba(24,28,35,.82);color:#dce3ec;font-size:14px;font-weight:600;display:block;text-align:center}
+body[data-theme=light] .pwa-btn{background:rgba(245,247,249,.88);border-color:rgba(40,48,60,.25);color:#1e252e}
